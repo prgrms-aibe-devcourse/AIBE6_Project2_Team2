@@ -1,17 +1,22 @@
 package com;
 
+import lombok.Getter;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
 
+@Getter
+@Setter
 public class Post {
-    int id;
-    String title;
-    String content;
+    private int id;
+    private String title;
+    private String content;
     // 좋아요
-    int likes;
-    // 댓글
-    Comment comment;
+    private int likes;
     // 작성 시간
-    LocalDateTime writeAt;
+    private LocalDateTime writeAt;
+    // 유저 정보..?
+    private User user;
 
     public Post(int id, String title, String content) {
         this.id = id;
@@ -21,51 +26,6 @@ public class Post {
         this.writeAt = LocalDateTime.now();
     }
 
-    // Getter
 
-    public int getId() {
-        return id;
-    }
-
-    public String getTitle() {
-        return title;
-    }
-
-    public String getContent() {
-        return content;
-    }
-
-    public int getLikes() {
-        return likes;
-    }
-
-    public Comment getComment() {
-        return comment;
-    }
-
-    public LocalDateTime getWriteAt() {
-        return writeAt;
-    }
-    // Setter
-
-    public void setId(int id) {
-        this.id = id;
-    }
-
-    public void setTitle(String title) {
-        this.title = title;
-    }
-
-    public void setContent(String content) {
-        this.content = content;
-    }
-
-    public void setLikes(int likes) {
-        this.likes = likes;
-    }
-
-    public void setComment(Comment comment) {
-        this.comment = comment;
-    }
 
 }
