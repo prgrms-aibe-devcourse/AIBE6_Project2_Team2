@@ -16,7 +16,6 @@ public class Post {
     // 작성 시간
     private LocalDateTime writeAt;
     // 유저 정보..?
-    private User user;
 
     public Post(int id, String title, String content) {
         this.id = id;
@@ -25,7 +24,6 @@ public class Post {
         this.likes = 0;
         this.writeAt = LocalDateTime.now();
     }
-
 
 
 }
